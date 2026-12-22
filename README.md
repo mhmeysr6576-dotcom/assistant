@@ -84,3 +84,19 @@ python -m assistant.train \
 ```
 
 Bu checkpoint yalnızca tiny demo amaçlıdır; genel bilgi veya üretim asistanı değildir. Daha anlamlı sonuçlar için daha büyük ve çeşitli veri seti gerekir. Eğitim ve üretim tamamen yerel dosyalarla çalışır.
+
+## Masaüstü asistan
+
+```bash
+python -m assistant.desktop
+```
+
+Pixel yüz sekmelerin kenarında gösterilir. Ayarlar sekmesinde asistan türü, model yolu, yerel sunucu URL'si, context boyutu, thread sayısı, temperature ve izin tercihleri bulunur. Tkinter Python kurulumunuzda varsayılan olarak gelir; Linux'ta `python3-tk` paketi gerekebilir.
+
+4 GB RAM için önerilen yerel model: **Llama 3.2 1B Instruct, Q4_K_M**. Context boyutunu 512 tutun; 3B ve üzeri modeller 4 GB RAM'de zorlanır. Modeli llama.cpp ile indirip sunucuyu loopback üzerinde başlatabilirsiniz:
+
+```bash
+llama-server -m /path/to/model.gguf -c 512 --threads 4 --host 127.0.0.1 --port 8080
+```
+
+Ardından Ayarlar sekmesinde **Local LLM** seçip model yolunu ve `http://127.0.0.1:8080` adresini girin.
