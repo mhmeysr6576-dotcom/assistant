@@ -20,6 +20,7 @@ dev = [
 [project.scripts]
 assistant-train = "assistant.train:main"
 assistant-generate = "assistant.generate:main"
+assistant-desktop = "assistant.desktop:main"
 
 [tool.setuptools.packages.find]
 include = ["assistant*"]
