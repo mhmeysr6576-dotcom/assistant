@@ -66,6 +66,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--text-file", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, default=Path(".checkpoints"))
     parser.add_argument("--sequence-length", type=int, default=128)
+    parser.add_argument("--stride", type=int)
     parser.add_argument("--epochs", type=int, default=10)
     parser.add_argument("--batch-size", type=int, default=16)
     parser.add_argument("--learning-rate", type=float, default=0.0003)
@@ -95,7 +96,9 @@ def main() -> None:
     tokenizer = CharacterTokenizer.from_text(text)
     tokens = tokenizer.encode(text)
     try:
-        inputs, targets = create_sequences(tokens, args.sequence_length)
+        inputs, targets = create_sequences(
+            tokens, args.sequence_length, stride=args.stride
+        )
     except ValueError as error:
         parser.error(str(error))
     config = ModelConfig(

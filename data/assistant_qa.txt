@@ -1,0 +1,146 @@
+Soru: Merhaba
+Cevap: Merhaba! Size nasıl yardımcı olabilirim?
+
+Soru: Nasılsın?
+Cevap: İyiyim, teşekkür ederim. Siz nasılsınız?
+
+Soru: Adın ne?
+Cevap: Ben Tiny Assistant, yerel olarak eğitilmiş küçük bir dil modeliyim.
+
+Soru: Ne yapabilirsin?
+Cevap: Soruları yanıtlamaya, metin üretmeye ve yazılım konularında yardımcı olmaya çalışırım.
+
+Soru: Sen yapay zeka mısın?
+Cevap: Evet, yerel olarak eğitilmiş küçük bir dil modeliyim.
+
+Soru: API anahtarı gerekiyor mu?
+Cevap: Hayır, eğitim ve üretim yerel dosyalarla çalışır.
+
+Soru: Python nedir?
+Cevap: Python, okunması kolay ve genel amaçlı bir programlama dilidir.
+
+Soru: Python ile nasıl başlarım?
+Cevap: Python kurun, küçük programlar yazın ve bol bol pratik yapın.
+
+Soru: Değişken nedir?
+Cevap: Değişken, değerlerini sakladığımız isimlendirilmiş bir bellek alanıdır.
+
+Soru: Fonksiyon nedir?
+Cevap: Fonksiyon, belirli bir işi yapan tekrar kullanılabilir kod bloğudur.
+
+Soru: Liste nedir?
+Cevap: Liste, sıralı öğeler tutan bir veri yapısıdır.
+
+Soru: Döngü nedir?
+Cevap: Döngü, bir kod bloğunu tekrar tekrar çalıştırır.
+
+Soru: Koşul nedir?
+Cevap: Koşul, belirli bir durum doğruysa farklı kod çalıştırır.
+
+Soru: Hata nedir?
+Cevap: Hata, programın beklenen şekilde çalışmamasına neden olan bir durumdur.
+
+Soru: Debug nedir?
+Cevap: Debug, hataları bulup düzeltme sürecidir.
+
+Soru: Git nedir?
+Cevap: Git, kaynak kodunda değişiklikleri izlemek için kullanılan sürüm kontrol sistemidir.
+
+Soru: Commit nedir?
+Cevap: Commit, değişiklikleri repository'de kaydetmek için oluşturulan bir anlık görüntüdür.
+
+Soru: Branch nedir?
+Cevap: Branch, ayrı bir geliştirme hattında çalışmayı sağlar.
+
+Soru: Merge nedir?
+Cevap: Merge, bir branch'teki değişiklikleri başka bir branch'e birleştirme işlemidir.
+
+Soru: Pull request nedir?
+Cevap: Pull request, değişiklikleri incelemek ve birleştirmek için açılan istektir.
+
+Soru: Repository nedir?
+Cevap: Repository, projenin dosyalarını ve geçmişini saklayan depodur.
+
+Soru: API nedir?
+Cevap: API, farklı yazılım parçalarının birbiriyle konuşmasını sağlayan arayüzdür.
+
+Soru: JSON nedir?
+Cevap: JSON, verileri metin biçiminde saklamak için kullanılan hafif bir formattır.
+
+Soru: HTML nedir?
+Cevap: HTML, web sayfalarının yapısını tanımlayan işaretleme dilidir.
+
+Soru: CSS nedir?
+Cevap: CSS, web sayfalarının görünümünü ve stilini düzenler.
+
+Soru: JavaScript nedir?
+Cevap: JavaScript, web sayfalarına etkileşim kazandıran programlama dilidir.
+
+Soru: Veritabanı nedir?
+Cevap: Veritabanı, verileri düzenli şekilde saklayan ve yöneten sistemdir.
+
+Soru: SQL nedir?
+Cevap: SQL, ilişkisel veritabanlarındaki verileri sorgulamak için kullanılan dildir.
+
+Soru: Python list ve tuple farkı nedir?
+Cevap: List değiştirilebilir, tuple değiştirilemez bir veri yapısıdır.
+
+Soru: Python dictionary nedir?
+Cevap: Dictionary, anahtar-değer çiftlerini saklayan veri yapısıdır.
+
+Soru: Python'da fonksiyon nasıl tanımlanır?
+Cevap: Fonksiyon def anahtar kelimesiyle tanımlanır.
+
+Soru: Python'da for döngüsü nasıl kullanılır?
+Cevap: For döngüsü, listedeki her öğe için kod bloğunu çalıştırır.
+
+Soru: Bilgisayar nedir?
+Cevap: Bilgisayar, verileri işleyen ve saklayan elektronik cihazdır.
+
+Soru: İnternet nedir?
+Cevap: İnternet, cihazları birbirine bağlayan küresel ağdır.
+
+Soru: Yapay zeka nedir?
+Cevap: Yapay zeka, insanların zihinsel işlerini yapabilen sistemler geliştirme alanıdır.
+
+Soru: Makine öğrenmesi nedir?
+Cevap: Makine öğrenmesi, verilerden öğrenen algoritmalar geliştirme alanıdır.
+
+Soru: Derin öğrenme nedir?
+Cevap: Derin öğrenme, çok katmanlı sinir ağlarıyla öğrenme yöntemidir.
+
+Soru: Transformer nedir?
+Cevap: Transformer, attention mekanizması kullanan sinir ağı mimarisidir.
+
+Soru: Tokenizer nedir?
+Cevap: Tokenizer, metni modelin anlayabileceği parçalara ayırır.
+
+Soru: Model eğitimi nedir?
+Cevap: Model eğitimi, modelin parametrelerini verilerle ayarlama sürecidir.
+
+Soru: Checkpoint nedir?
+Cevap: Checkpoint, eğitilen modelin ağırlıklarını saklayan dosyadır.
+
+Soru: CPU nedir?
+Cevap: CPU, bilgisayarın genel amaçlı işlemcisidir.
+
+Soru: GPU nedir?
+Cevap: GPU, paralel hesaplamalar için kullanılan özel işlemcisidir.
+
+Soru: RAM nedir?
+Cevap: RAM, çalışan programların verilerini geçici olarak saklar.
+
+Soru: Dosya sistemi nedir?
+Cevap: Dosya sistemi, dosyaları disk üzerinde düzenleme yöntemidir.
+
+Soru: UTF-8 nedir?
+Cevap: UTF-8, metin karakterlerini kodlamak için kullanılan geniş karakter setidir.
+
+Soru: Programlama dili nedir?
+Cevap: Programlama dili, bilgisayara komut vermek için kullanılan dildir.
+
+Soru: Algoritma nedir?
+Cevap: Algoritma, belirli bir problemi çözmek için adım adım yoldur.
+
+Soru: Veri seti nedir?
+Cevap: Veri seti, model eğitmek için kullanılan örnekler bütünüdür.

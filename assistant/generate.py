@@ -17,6 +17,7 @@ def generate(
     prompt: str,
     max_new_tokens: int,
     temperature: float = 0.8,
+    stop_on_blank_line: bool = False,
 ) -> str:
     if max_new_tokens < 0:
         raise ValueError("max_new_tokens must not be negative")
@@ -34,6 +35,8 @@ def generate(
         probabilities = torch.softmax(logits, dim=-1)
         next_token = torch.multinomial(probabilities, num_samples=1).item()
         generated.append(next_token)
+        if stop_on_blank_line and "\n\n" in tokenizer.decode(generated[len(tokens) :]):
+            break
     return tokenizer.decode(generated)
 
 
@@ -43,6 +46,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--prompt", required=True)
     parser.add_argument("--max-new-tokens", type=int, default=50)
     parser.add_argument("--temperature", type=float, default=0.8)
+    parser.add_argument("--stop-on-blank-line", action="store_true")
     parser.add_argument("--device", default="cpu")
     return parser
 
@@ -58,6 +62,7 @@ def main() -> None:
             args.prompt,
             max_new_tokens=args.max_new_tokens,
             temperature=args.temperature,
+            stop_on_blank_line=args.stop_on_blank_line,
         )
     except ValueError as error:
         parser.error(str(error))

@@ -49,4 +49,38 @@ python -m assistant.generate \
 pytest
 ```
 
-Modelin kaliteli cevaplar üretmesi için yeterli ve alakalı metin verisiyle eğitilmesi gerekir. Eğitim ve üretim tamamen yerel dosyalarla çalışır.
+## Tiny asistan demo
+
+`data/assistant_qa.txt`, 50 soru-cevap çiftinden oluşan tiny sentetik veri setidir. `models/tiny-assistant.pt`, bu veri setiyle 120 epoch eğitilmiş 322 KB checkpoint'tir.
+
+Hazır checkpoint ile soru sormak:
+
+```bash
+python -m assistant.generate \
+  --checkpoint models/tiny-assistant.pt \
+  --prompt $'Soru: Python nedir?\nCevap: ' \
+  --max-new-tokens 120 \
+  --temperature 0.7 \
+  --stop-on-blank-line
+```
+
+Demo eğitimi yeniden üretmek:
+
+```bash
+python -m assistant.train \
+  --text-file data/assistant_qa.txt \
+  --output-dir .checkpoints \
+  --epochs 120 \
+  --sequence-length 64 \
+  --stride 1 \
+  --max-seq-len 64 \
+  --d-model 64 \
+  --nhead 4 \
+  --num-layers 2 \
+  --dim-feedforward 128 \
+  --batch-size 64 \
+  --learning-rate 0.001 \
+  --device cpu
+```
+
+Bu checkpoint yalnızca tiny demo amaçlıdır; genel bilgi veya üretim asistanı değildir. Daha anlamlı sonuçlar için daha büyük ve çeşitli veri seti gerekir. Eğitim ve üretim tamamen yerel dosyalarla çalışır.
